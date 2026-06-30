@@ -76,7 +76,7 @@ function App() {
             Ahmad Saeed
           </h1>
           <p className="text-2xl text-blue-400 mb-6">
-            Aspiring Software Developer
+             Software Developer
           </p>
           <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
             Strong foundation in web, desktop, and Android development with hands-on academic project experience and problem-solving skills.
