@@ -108,7 +108,7 @@ function App() {
           <h2 className="text-4xl font-bold mb-8 text-center">About Me</h2>
           <div className="bg-slate-700/50 p-8 rounded-lg border border-slate-600">
             <p className="text-lg text-gray-300 leading-relaxed">
-              I am an aspiring software developer currently in my 6th semester of BSCS at ARID Institute of Science. 
+              I am an aspiring software developer of BSCS Graduate at ARID Institute of Science.
               With a strong foundation in web, desktop, and Android development, I bring hands-on academic project 
               experience and strong problem-solving skills. I am passionate about creating efficient, user-friendly 
               applications and staying updated with the latest technologies.
